@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- ===== Proview Exam - Safe Exam Browser configuration ===== -->
+	<!-- Start URL: Proview web exam login (students land here in kiosk mode) -->
+	<key>startURL</key>
+	<string>https://examly-3tlmts2-preview-4200.runable.site/student/login</string>
+	<key>sebConfigPurpose</key>
+	<integer>0</integer>
+
+	<!-- ===== Quit / exit control (admin only) ===== -->
+	<key>allowQuit</key>
+	<true/>
+	<key>quitURL</key>
+	<string>https://examly-3tlmts2-preview-4200.runable.site/student/exit</string>
+	<key>quitURLConfirm</key>
+	<false/>
+	<!-- SHA256 of quit password "Skilltimate@Exit2026" -->
+	<key>hashedQuitPassword</key>
+	<string>e0fc3d58be683256ed5afa2fcfdd1b2fcaa3f1bf408a06219982ea903ff87468</string>
+	<!-- Admin/settings password: blocks students from opening or editing this .seb
+	     in SEB's Configuration Tool. SHA256 of "Skilltimate@Admin2026" -->
+	<key>hashedAdminPassword</key>
+	<string>73778322a6fdd0e15f30656163c965ac406a31051573a6c085bd217cd112c6b5</string>
+
+	<!-- ===== Kiosk / lockdown ===== -->
+	<key>allowUserSwitching</key>
+	<false/>
+	<key>allowVirtualMachine</key>
+	<false/>
+	<key>allowSwitchToApplications</key>
+	<false/>
+	<key>allowFlashFullscreen</key>
+	<false/>
+	<key>createNewDesktop</key>
+	<true/>
+	<key>killExplorerShell</key>
+	<false/>
+	<key>enableAppSwitcherCheck</key>
+	<true/>
+	<key>forceAppFolderInstall</key>
+	<true/>
+	<key>allowWLAN</key>
+	<false/>
+	<key>enableChromeNotifications</key>
+	<false/>
+
+	<!-- ===== Browser window ===== -->
+	<key>browserViewMode</key>
+	<integer>1</integer>
+	<key>mainBrowserWindowWidth</key>
+	<string>100%</string>
+	<key>mainBrowserWindowHeight</key>
+	<string>100%</string>
+	<key>enableBrowserWindowToolbar</key>
+	<false/>
+	<key>hideBrowserWindowToolbar</key>
+	<true/>
+	<key>showMenuBar</key>
+	<false/>
+	<key>showTaskBar</key>
+	<true/>
+	<key>taskBarHeight</key>
+	<integer>40</integer>
+	<key>touchOptimized</key>
+	<false/>
+	<key>enableZoomText</key>
+	<false/>
+	<key>enableZoomPage</key>
+	<false/>
+	<key>zoomMode</key>
+	<integer>0</integer>
+	<key>allowSpellCheck</key>
+	<false/>
+	<key>allowDictionaryLookup</key>
+	<false/>
+
+	<!-- ===== Navigation restrictions ===== -->
+	<key>allowBrowsingBackForward</key>
+	<false/>
+	<key>allowReload</key>
+	<true/>
+	<key>showReloadButton</key>
+	<false/>
+	<key>showReloadWarning</key>
+	<true/>
+	<key>allowAddressBar</key>
+	<false/>
+	<key>allowNavigationBar</key>
+	<false/>
+	<key>newBrowserWindowByLinkPolicy</key>
+	<integer>0</integer>
+	<key>newBrowserWindowByScriptPolicy</key>
+	<integer>0</integer>
+	<key>blockPopUpWindows</key>
+	<true/>
+
+	<!-- ===== Copy / paste / screen capture ===== -->
+	<key>allowCopy</key>
+	<false/>
+	<key>allowCut</key>
+	<false/>
+	<key>allowPaste</key>
+	<false/>
+	<key>enablePrivateClipboard</key>
+	<true/>
+	<key>allowScreenSharing</key>
+	<false/>
+	<key>enableScreenProctoring</key>
+	<false/>
+	<key>allowPrint</key>
+	<false/>
+	<key>allowDownUploads</key>
+	<false/>
+
+	<!-- ===== Keyboard / shortcuts blocking ===== -->
+	<key>enableEsc</key>
+	<false/>
+	<key>enableCtrlEsc</key>
+	<false/>
+	<key>enableAltEsc</key>
+	<false/>
+	<key>enableAltTab</key>
+	<false/>
+	<key>enableAltF4</key>
+	<false/>
+	<key>enableRightMouse</key>
+	<false/>
+	<key>enablePrintScreen</key>
+	<false/>
+	<key>enableAltMouseWheel</key>
+	<false/>
+	<key>enableF1</key>
+	<false/>
+	<key>enableF3</key>
+	<false/>
+	<key>enableF4</key>
+	<false/>
+	<key>enableF5</key>
+	<true/>
+	<key>enableF6</key>
+	<false/>
+	<key>enableF11</key>
+	<false/>
+	<key>enableF12</key>
+	<false/>
+	<key>enableStartMenu</key>
+	<false/>
+
+	<!-- ===== Logging ===== -->
+	<key>enableLogging</key>
+	<true/>
+	<key>allowApplicationLog</key>
+	<false/>
+
+	<!-- ===== URL filter: only allow the Proview domain ===== -->
+	<key>URLFilterEnable</key>
+	<true/>
+	<key>URLFilterEnableContentFilter</key>
+	<false/>
+	<key>blacklistURLFilter</key>
+	<string></string>
+	<key>whitelistURLFilter</key>
+	<string>examly-3tlmts2-preview-4200.runable.site;*.runable.site</string>
+	<key>URLFilterRules</key>
+	<array>
+		<dict>
+			<key>action</key>
+			<integer>1</integer>
+			<key>active</key>
+			<true/>
+			<key>expression</key>
+			<string>examly-3tlmts2-preview-4200.runable.site/*</string>
+			<key>regex</key>
+			<false/>
+		</dict>
+	</array>
+</dict>
+</plist>
